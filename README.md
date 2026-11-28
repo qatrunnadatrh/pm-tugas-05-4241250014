@@ -14,7 +14,7 @@ flutter test
 ## Tangkapan layar
 | Mode terang | Mode gelap |
 |-------------|------------|
-| ![terang] screenshot_terang.png | ![gelap] screenshot_gelap.png |
+| ![terang] (screenshot/screenshot_terang.png) | ![gelap] (screenshot/screenshot_gelap.png) |
 
 ## Diagram widget tree
 `[S]` = StatelessWidget, `[F]` = StatefulWidget.
